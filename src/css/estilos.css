@@ -71,7 +71,6 @@ body{
   color: var(--color-texto);
   background-color: var(--color-fondo);
   line-height: 1.6;
-  min-width: 320px;
 }
 
 h1, h2, h3{
@@ -187,7 +186,7 @@ a{
   color: var(--azul-accion);
   background-color: var(--color-fondo);
   border-radius: 999px;
-  font-size: 0.85;
+  font-size: 0.85rem;
   font-weight: 700;
 }
 
@@ -275,7 +274,7 @@ a{
 }
 
 .buscador__diccionario button:focus-visible{
-  outline: 2px solid var(--color-primario);
+  outline: 2px solid var(--azul-accion);
   outline-offset: 3px;
 }
 
@@ -404,7 +403,7 @@ a{
   margin-block: 3rem;
 }
 
-.terminos__populares h2, p{
+.terminos__populares h2, .terminos__populares p{
   text-align: center;
   margin-bottom: 1rem;
 }
@@ -420,7 +419,6 @@ a{
   background-color: var(--color-superficie);
   border: 1px solid var(--color-borde);
   border-radius: 16px;
-  flex: 1;
 }
 
 .tarjeta__termino h3 {
@@ -675,10 +673,13 @@ a{
   }
 
   .marca{
-    display: inline-block;
     display: flex;
     justify-content: center;
     align-items: center;
+  }
+  
+  .menu__toggle{
+    display:none;
   }
 
   .navegacion{
@@ -771,11 +772,11 @@ a{
     overflow-wrap: break-word;
   }
 
-  .buscador-diccionario__campo {
+  .buscador__diccionario-campo {
     flex-wrap: wrap;
   }
 
-  .buscador-diccionario input {
+  .buscador__diccionario input {
     width: 100%;
   }
 
@@ -822,10 +823,9 @@ a{
     grid-template-columns: repeat(2, 1fr);
     align-items: center;
     gap: 2rem;
-    background-color: --var(--blanco);
     border-radius: 16px;
     overflow: hidden;
-    box-shadow: 0 4px 16px rgb(10, 25, 41, 0.08);
+    box-shadow: 0 4px 16px #0A192914;
 }
 
 #titulo__destacados{
@@ -995,7 +995,7 @@ a{
     display: flex;
     flex-direction: column;
     align-items: start;
-    line-height: 0.80;
+    line-height: 1.4;
     color: var(--color-texto-secundario)
 }
 
@@ -1049,7 +1049,7 @@ a{
 }
 
 .articulo__indice a:hover {
-    color: var(--color-accion);
+    color: var(--azul-accion);
     text-decoration: underline;
 }
 
@@ -1099,13 +1099,13 @@ a{
 }
 
 .articulo > section:last-of-type a {
-    color: var(--color-enlace);
+    color: var(--azul-accion);
     text-decoration: underline;
     text-underline-offset: 3px;
 }
 
 .articulo > section:last-of-type a:hover {
-    color: var(--color-accion);
+    color: var(--azul-accion);
 }
 
 /* Tablet */
@@ -1134,7 +1134,7 @@ a{
 }
 
 .articulo__volver:hover {
-    color: var(--color-accion);
+    color: var(--azul-accion);
     text-decoration: underline;
 }
 
@@ -1160,7 +1160,7 @@ a{
         padding: 1.25rem;
     }
 
-    .articulo > section h2 h3 {
+    .articulo > section h2, .articulo > section h3 {
         font-size: 1.4rem;
     }
 
