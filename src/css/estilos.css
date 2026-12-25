@@ -97,7 +97,7 @@ a{
 .marca img{
   width: 240px;
   height: auto;
-  filter: drop-shadow(0 10px 20px var(--violeta-accion))
+  filter: drop-shadow(0 10px 20px var(--violeta-accion));
 }
 
 .marca__nombre{
@@ -249,11 +249,11 @@ a{
   border-radius: 8px;
   background-color: var(--color-superficie);
   color:var(--color-texto);
-  font: inherit
+  font: inherit;
 }
 
 .buscador__diccionario input:focus-visible {
-  outline: 2px solid var(--color-primario);
+  outline: 2px solid var(--azul-accion);
   outline-offset: 2px;
 }
 
@@ -296,7 +296,11 @@ a{
   background-color: var(--color-superficie);
   border: 1px solid var(--color-borde);
   border-radius: 16px;
-  text-decoration: none;
+  text-decoration: none; 
+  transition:
+    border-color 180ms ease,
+    box-shadow 180ms ease,
+    transform 180ms ease;
 }
 
 .tarjeta__icono {
@@ -341,13 +345,6 @@ a{
   font-size: 1.25rem;
   line-height: 1;
   transition: transform 180ms ease;
-}
-
-.tarjeta {
-  transition:
-    border-color 180ms ease,
-    box-shadow 180ms ease,
-    transform 180ms ease;
 }
 
 .tarjeta:hover {
@@ -839,13 +836,7 @@ a{
     margin-bottom: 2.5rem;
 }
 
-.articulo > section h2 {
-    font-size: 1.6rem;
-    color: var(--color-texto);
-    margin-bottom: 1rem;
-}
-
-.articulo > section h3 {
+.articulo > section h2, .articulo > section h3 {
     font-size: 1.6rem;
     color: var(--color-texto);
     margin-bottom: 1rem;
@@ -1216,6 +1207,10 @@ a{
 
   .presentacion {
     max-width: 1440px;
+  }
+
+  .articulos__lista {
+    gap: 2rem;
   }
 
   .pie__contenido {
