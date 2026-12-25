@@ -365,18 +365,6 @@ a{
   outline-offset: 3px;
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .tarjeta,
-  .tarjeta__flecha {
-    transition: none;
-  }
-
-  .tarjeta:hover {
-    transform: none;
-  }
-}
-
-
 /* TERMINOS MEDICOS POPULARES */
 
 /*.terminos__populares {
@@ -590,209 +578,12 @@ a{
   color: #B9C9D5;
   font-size: 0.8rem;
 }
-
-@media (min-width: 450px) and (max-width: 930px) {
-
-  .cabecera {
-    position: relative;
-    justify-content: space-between;
-  }
-
-  .menu__toggle {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-
-  .navegacion {
-    width: 40dvw;
-    height: 50dvh;
-    display: none;
-    position: absolute;
-    top: 100%;
-    right: 1%;
-    z-index: 1000;
-    flex-direction: column;
-    gap: 0.5rem;
-    min-width: 220px;
-    padding: 1rem;
-    background-color: var(--color-superficie);
-    border: 1px solid var(--color-borde);
-    border-radius: 12px;
-    box-shadow: 0 4px 16px rgb(10 25 40 / 12%);
-  }
-
-  .navegacion.active {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    border-radius: 10px;
-  }
-
-  .navegacion__enlace {
-    justify-content: center;
-    font-size: 1.4rem;
-    margin: 1rem;
-    width: 100%;
-  }
-
-}
-
-
-/* NAVEGACIÓN MOVIL */
-
-@media (max-width: 375px) {
-  .navegacion__enlace > span:not(.navegacion__icono) {
-    display: none;
-  }
-
-  .navegacion__enlace {
-    justify-content: center;
-    min-height: 3rem;
-  }
-}
-
-/* ADAPCION TABLETAS*/
-@media (max-width: 850px) {
-
-    .lista__terminos {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .pie__contenido {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 2rem;
-  }
-}
-
-@media (max-width: 500px){
-  .cabecera{
-    display: block;
-    padding: 1rem 1.25rem;
-  }
-
-  .marca{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-  }
-  
-  .menu__toggle{
-    display:none;
-  }
-
-  .navegacion{
-    position: fixed;
-    z-index: 1000;
-    right: 0;
-    bottom: 0; 
-    left: 0;
-    display: grid;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
-    gap: 0;
-    padding: 0.5rem 0.25rem;
-    padding-bottom: calc(0.5rem + env(safe-area-inset-bottom));
-    background-color: var(--blanco);
-    border-top: 1px solid #DCE3E8; 
-  }
-
-  .navegacion__enlace {
-    flex-direction: column;
-    gap: 0.25rem;
-    min-width: 0;
-    min-height: 3.5rem;
-    padding: 0.4rem 0.1rem;
-    border-radius: 0.5rem;
-    font-size: 0.68rem;
-    text-align: center;
-    overflow-wrap: anywhere;
-  }
-
-  .navegacion__icono {
-    font-size: 1.25rem;
-  }
-
-  .contenido {
-    padding-bottom: 6rem;
-  }
-
-  .presentacion {
-    padding-block: 2rem 1.25rem;
-    grid-template-columns: 1fr;
-    gap: 1.5rem;
-  }
-
-  .lista__terminos {
-    grid-template-columns: 1fr;
-  }
-
-
-   .orientacion__encabezado{
-    margin: 1.5rem;
-    padding: 0.4rem;
-  }
-
-  .orientacion__lista{
-    grid-template-columns: 1fr;
-  }
-
-   .secciones {
-    grid-template-columns: 1fr;
-  }
-
- .pie {
-    display: none;
-  }
-
+   
   /*.pie__contenido { grid-template-columns: 1fr; gap: 1.5rem; padding-block: 2rem; }
   .pie__columna { display: none; }    
   .pie__marca  { text-align: center; }
   .pie__descripcion, .pie__aviso { max-width: none; }
-}*/
-}
-
-@media (max-width: 700px) {
-  .presentacion {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 1.5rem;
-    padding: 1.25rem;
-  }
-
-  .presentacion__contenido {
-    min-width: 0;
-  }
-
-  .presentacion h1 {
-    font-size: clamp(1.8rem, 7vw, 2.4rem);
-    overflow-wrap: break-word;
-  }
-
-  .presentacion__descripcion {
-    overflow-wrap: break-word;
-  }
-
-  .buscador__diccionario-campo {
-    flex-wrap: wrap;
-  }
-
-  .buscador__diccionario input {
-    width: 100%;
-  }
-
-  .presentacion__visual{
-    width: 100%;
-    justify-self: center;
-  }
-
-  .presentacion__visual img {
-    display: block;
-    width: 100%;
-    max-width: 260px;
-    height: auto;
-    margin-inline: auto;
-  }
-}
+}*
 
 
 /* ===============================================================
@@ -877,17 +668,6 @@ a{
 
 .articulo__enlace:hover{
     background-color: var(--azul-profundo);
-}
-
-
-@media (max-width: 700px) {
-    .articulo__destacado {
-        grid-template-columns: 1fr;
-    }
-
-    .articulo__informacion{
-        padding: 1.25rem
-    }
 }
 
 #titulo__recientes{
@@ -1108,19 +888,6 @@ a{
     color: var(--azul-accion);
 }
 
-/* Tablet */
-@media (max-width: 900px) {
-    .articulos__lista {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-/* Móvil */
-@media (max-width: 600px) {
-    .articulos__lista {
-        grid-template-columns: 1fr;
-    }
-}
 
 /* ENLACE PARA VOLVER A LOS ARTÍCULOS */
 
@@ -1138,36 +905,6 @@ a{
     text-decoration: underline;
 }
 
-/* DISEÑO RESPONSIVE DEL ARTÍCULO */
-
-@media (max-width: 600px) {
-    .articulo {
-        width: min(100% - 1.5rem, 900px);
-        margin: 1rem auto;
-        padding: 1.25rem;
-        border-radius: 0.75rem;
-    }
-
-    .articulo__encabezado .articulo__titulo {
-        font-size: 1.8rem;
-    }
-
-    .articulo__encabezado .articulo__descripcion {
-        font-size: 1rem;
-    }
-
-    .articulo__indice {
-        padding: 1.25rem;
-    }
-
-    .articulo > section h2, .articulo > section h3 {
-        font-size: 1.4rem;
-    }
-
-    .articulo__imagen-principal {
-        margin-bottom: 2rem;
-    }
-}
 
 .articulo__tabla{
     padding: 0.82rem;
@@ -1183,4 +920,321 @@ a{
 #prediabetes td{
     border-top: none;
     border-bottom: 1px solid var(--violeta-accion);
+}
+
+
+/* ==========================================================
+   DISEÑO RESPONSIVE Y ACCESIBILIDAD
+   ========================================================== */
+
+
+/* 1. TABLET: 601px - 930px
+   ---------------------------------------------------------- */
+
+@media (min-width: 601px) and (max-width: 930px) {
+
+  /* Cabecera y navegación desplegable */
+
+  .cabecera {
+    position: relative;
+    justify-content: space-between;
+  }
+
+  .menu__toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .navegacion {
+    width: 40dvw;
+    height: 50dvh;
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 1%;
+    z-index: 1000;
+    flex-direction: column;
+    gap: 0.5rem;
+    min-width: 220px;
+    padding: 1rem;
+    background-color: var(--color-superficie);
+    border: 1px solid var(--color-borde);
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgb(10 25 40 / 12%);
+  }
+
+  .navegacion.active {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+  }
+
+  .navegacion__enlace {
+    justify-content: center;
+    font-size: 1.4rem;
+    margin: 1rem;
+    width: 100%;
+  }
+
+  /* Términos médicos */
+
+  .lista__terminos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  /* Footer */
+
+  .pie__contenido {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem;
+  }
+
+  /* Tarjetas de artículos */
+
+  .articulos__lista {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+}
+
+
+/* 2. AJUSTES PARA PANTALLAS DE HASTA 700px
+   ---------------------------------------------------------- */
+
+@media (max-width: 700px) {
+
+  /* Presentación principal */
+
+  .presentacion {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+    padding: 1.25rem;
+  }
+
+  .presentacion__contenido {
+    min-width: 0;
+  }
+
+  .presentacion h1 {
+    font-size: clamp(1.8rem, 7vw, 2.4rem);
+    overflow-wrap: break-word;
+  }
+
+  .presentacion__descripcion {
+    overflow-wrap: break-word;
+  }
+
+  .buscador__diccionario-campo {
+    flex-wrap: wrap;
+  }
+
+  .buscador__diccionario input {
+    width: 100%;
+  }
+
+  .presentacion__visual {
+    width: 100%;
+    justify-self: center;
+  }
+
+  .presentacion__visual img {
+    display: block;
+    width: 100%;
+    max-width: 260px;
+    height: auto;
+    margin-inline: auto;
+  }
+
+  /* Artículo destacado */
+
+  .articulo__destacado {
+    grid-template-columns: 1fr;
+  }
+
+  .articulo__informacion {
+    padding: 1.25rem;
+  }
+}
+
+
+/* 3. MÓVIL: HASTA 600px
+   ---------------------------------------------------------- */
+
+@media (max-width: 600px) {
+
+  /* Cabecera */
+
+  .cabecera {
+    display: block;
+    padding: 1rem 1.25rem;
+  }
+
+  .marca {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .menu__toggle {
+    display: none;
+  }
+
+  /* Navegación inferior */
+
+  .navegacion {
+    position: fixed;
+    z-index: 1000;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 0;
+    padding: 0.5rem 0.25rem;
+    padding-bottom: calc(0.5rem + env(safe-area-inset-bottom));
+    background-color: var(--blanco);
+    border-top: 1px solid #DCE3E8;
+  }
+
+  .navegacion__enlace {
+    flex-direction: column;
+    gap: 0.25rem;
+    min-width: 0;
+    min-height: 3.5rem;
+    padding: 0.4rem 0.1rem;
+    border-radius: 0.5rem;
+    font-size: 0.68rem;
+    text-align: center;
+    overflow-wrap: anywhere;
+  }
+
+  .navegacion__icono {
+    font-size: 1.25rem;
+  }
+
+  /* Contenido */
+
+  .contenido {
+    padding-bottom: 6rem;
+  }
+
+  .presentacion {
+    padding-block: 2rem 1.25rem;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .lista__terminos {
+    grid-template-columns: 1fr;
+  }
+
+  .orientacion__encabezado {
+    margin: 1.5rem;
+    padding: 0.4rem;
+  }
+
+  .orientacion__lista {
+    grid-template-columns: 1fr;
+  }
+
+  .secciones {
+    grid-template-columns: 1fr;
+  }
+
+  /* Artículos */
+
+  .articulos__lista {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+  }
+
+  /* Footer */
+
+  .pie {
+    display: none;
+  }
+
+  /* Artículo individual */
+
+  .articulo {
+    width: min(100% - 1.5rem, 900px);
+    margin: 1rem auto;
+    padding: 1.25rem;
+    border-radius: 0.75rem;
+  }
+
+  .articulo__encabezado .articulo__titulo {
+    font-size: 1.8rem;
+  }
+
+  .articulo__encabezado .articulo__descripcion {
+    font-size: 1rem;
+  }
+
+  .articulo__indice {
+    padding: 1.25rem;
+  }
+
+  .articulo > section h2,
+  .articulo > section h3 {
+    font-size: 1.4rem;
+  }
+
+  .articulo__imagen-principal {
+    margin-bottom: 2rem;
+  }
+}
+
+
+/* 4. MÓVILES PEQUEÑOS: HASTA 375px
+   ---------------------------------------------------------- */
+
+@media (max-width: 375px) {
+
+  .navegacion__enlace > span:not(.navegacion__icono) {
+    display: none;
+  }
+
+  .navegacion__enlace {
+    justify-content: center;
+    min-height: 3rem;
+  }
+}
+
+
+/* 5. PANTALLAS GRANDES: DESDE 1600px
+   ---------------------------------------------------------- */
+
+@media (min-width: 1600px) {
+
+  .contenido {
+    width: min(100% - 4rem, 1440px);
+  }
+
+  .presentacion {
+    max-width: 1440px;
+  }
+
+  .pie__contenido {
+    width: min(100% - 4rem, 1440px);
+  }
+}
+
+
+/* 6. ACCESIBILIDAD: MOVIMIENTO REDUCIDO
+   ---------------------------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .tarjeta,
+  .tarjeta__flecha {
+    transition: none;
+  }
+
+  .tarjeta:hover {
+    transform: none;
+  }
 }
