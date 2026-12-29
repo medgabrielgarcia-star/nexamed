@@ -97,7 +97,7 @@ a{
 .marca img{
   width: 240px;
   height: auto;
-  filter: drop-shadow(0 10px 20px var(--violeta-accion));
+  filter: drop-shadow(0 12px 21px #5A51E8BF);
 }
 
 .marca__nombre{
@@ -116,7 +116,7 @@ a{
   display: flex;
   align-items: center;
   justify-content: flex-end;
-  gap: 0.25rem;
+  gap: 0.5rem;
   min-width: 0;
 }
 
@@ -124,20 +124,19 @@ a{
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 0.4rem;
-  padding-inline: 0.5rem;
+  gap: 1rem;
+  padding: 0.5rem 0.7rem;
   white-space: nowrap;
   border-radius: 0.65rem;
   color:var(--gris-texto);
   font-size: 0.95rem;
   font-weight: 700;
-  transition: background-color 0.2s, color 0.2s;
-}
+  }
 
 .navegacion__enlace:hover, .navegacion__enlace[aria-current="page"] {
   color: var(--color-superficie);
   background-color: var(--violeta-accion);
-  padding: 0.4rem 0.8rem;
+  padding: 0.5rem 0.7rem;
 }
 
 .navegacion__icono{
@@ -390,7 +389,11 @@ a{
 
 .terminos__populares h2, .terminos__populares p{
   text-align: center;
-  margin-bottom: 1rem;
+  padding: 0.7rem;
+}
+
+.terminos__populares p{
+    margin-bottom: 1.5rem;
 }
 .lista__terminos {
   display: grid;
@@ -400,7 +403,7 @@ a{
 
 .tarjeta__termino {
   min-width: 0;
-  padding: 1.5rem 2rem;
+  padding: 1.4rem 1.7rem;
   background-color: var(--color-superficie);
   border: 1px solid var(--color-borde);
   border-radius: 16px;
@@ -410,6 +413,7 @@ a{
   margin-bottom: 0.65rem;
   color: var(--color-texto);
   font-size: 1.1rem;
+  text-align: center;
 }
 
 .tarjeta__termino p {
