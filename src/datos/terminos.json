@@ -20,7 +20,7 @@
   {
     "id": 4,
     "termino": "Dolor",
-    "definicion": "Experiencia sensorial y emocional desagradable asociada o similar a la que se relaciona con una lesión real o potencial.",
+    "definicion": "Sensación desagradable o de sufrimiento que puede deberse a una lesión o enfermedad, aunque a veces no se encuentra un daño visible",
     "categoria": "Signos y síntomas"
   },
   {
@@ -38,13 +38,13 @@
   {
     "id": 7,
     "termino": "Diabetes mellitus",
-    "definicion": "Enfermedad metabólica caracterizada por niveles elevados de glucosa en sangre debido a alteraciones en la producción o acción de la insulina.",
+    "definicion": "Enfermedad en la que hay demasiada azúcar (glucosa) en la sangre porque el cuerpo no produce suficiente insulina o no la usa bien.",
     "categoria": "Enfermedades y condiciones"
   },
   {
     "id": 8,
     "termino": "Anemia",
-    "definicion": "Condición en la que la concentración de hemoglobina en la sangre es inferior a los valores normales para la edad, sexo y otras condiciones.",
+    "definicion": "Tener menos hemoglobina de lo normal. La hemoglobina es la proteína de la sangre que transporta oxígeno.",
     "categoria": "Enfermedades y condiciones"
   },
   {
@@ -296,7 +296,7 @@
   {
     "id": 50,
     "termino": "Colesterol LDL",
-    "definicion": "Tipo de colesterol que transporta grasa hacia los tejidos. Cuando está elevado, favorece la acumulación de placas en las arterias, por lo que se conoce como colesterol malo.",
+    "definicion": "Se le llama colesterol 'malo' porque, en exceso, se acumula en las arterias y puede estrecharlas.",
     "categoria": "Exámenes y mediciones"
   },
   {
@@ -398,7 +398,7 @@
   {
     "id": 67,
     "termino": "Retinopatía diabética",
-    "definicion": "Daño en los pequeños vasos sanguíneos de la retina causado por la diabetes. Puede afectar la visión y, si no se trata, provocar pérdida visual.",
+    "definicion": "Daño causado por la diabetes en los pequeños vasos de la retina (la capa del fondo de ojo que capta la luz). Puede llevar a perder la visión.",
     "categoria": "Enfermedades y condiciones"
   },
   {
@@ -458,13 +458,13 @@
   {
     "id": 77,
     "termino": "Tiroiditis de Hashimoto",
-    "definicion": "Enfermedad autoinmune en la que el sistema de defensa del cuerpo ataca la glándula tiroides y puede provocar una disminución de su funcionamiento.",
+    "definicion": "Enfermedad en las que las defensas del cuerpo atacan por error a la tiroides y pueden hacer que funcione menos.",
     "categoria": "Enfermedades y condiciones"
   },
   {
     "id": 78,
     "termino": "Anticuerpos anti-TPO",
-    "definicion": "Anticuerpos que atacan una enzima de la glándula tiroides. Su presencia en la sangre puede ayudar a identificar enfermedades tiroideas autoinmunes.",
+    "definicion": "Proteínas de las defensas que actúan contra una sustancia propia de la tiroides. Puede indicar que las defensas la están atacando.",
     "categoria": "Exámenes y mediciones"
   },
   {
@@ -818,7 +818,7 @@
   {
     "id": 137,
     "termino": "Plaquetas",
-    "definicion": "Pequeños fragmentos de células que circulan en la sangre y ayudan a formar coágulos para detener las hemorragias.",
+    "definicion": "Parte muy pequeñas de células que ayudan a detener los sangrados.",
     "categoria": "Exámenes y mediciones"
   },
   {
