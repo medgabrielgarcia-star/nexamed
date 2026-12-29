@@ -118,5 +118,725 @@
     "termino": "Factor de riesgo",
     "definicion": "Característica, condición o exposición que aumenta la probabilidad de desarrollar una enfermedad o presentar un problema de salud.",
     "categoria": "Conceptos médicos"
+  }, 
+  {
+    "id": 21,
+    "termino": "Tos",
+    "definicion": "Expulsión repentina de aire por la boca que ayuda a limpiar las vías respiratorias de mucosidad, partículas o sustancias irritantes.",
+    "categoria": "Signos y síntomas"
+  },
+  {
+    "id": 22,
+    "termino": "Dificultad para respirar",
+    "definicion": "Sensación de que falta el aire o de que respirar requiere más esfuerzo de lo habitual. También se conoce como disnea.",
+    "categoria": "Signos y síntomas"
+  },
+  {
+    "id": 23,
+    "termino": "Mareo",
+    "definicion": "Sensación de inestabilidad, aturdimiento o pérdida del equilibrio. Puede tener distintas causas y no siempre significa que todo esté girando.",
+    "categoria": "Signos y síntomas"
+  },
+  {
+    "id": 24,
+    "termino": "Náuseas",
+    "definicion": "Sensación de malestar en el estómago que produce ganas de vomitar, aunque no siempre termina en vómito.",
+    "categoria": "Signos y síntomas"
+  },
+  {
+    "id": 25,
+    "termino": "Vómito",
+    "definicion": "Expulsión del contenido del estómago por la boca. Puede aparecer por infecciones, problemas digestivos, medicamentos u otras causas.",
+    "categoria": "Signos y síntomas"
+  },
+  {
+    "id": 26,
+    "termino": "Diarrea",
+    "definicion": "Evacuación de heces más blandas o líquidas de lo habitual, generalmente tres o más veces al día.",
+    "categoria": "Signos y síntomas"
+  },
+  {
+    "id": 27,
+    "termino": "Estreñimiento",
+    "definicion": "Dificultad para evacuar, hacer deposiciones con poca frecuencia o expulsar heces duras y secas.",
+    "categoria": "Signos y síntomas"
+  },
+  {
+    "id": 28,
+    "termino": "Palpitaciones",
+    "definicion": "Sensación de notar los latidos del corazón de forma más fuerte, rápida o irregular de lo habitual.",
+    "categoria": "Signos y síntomas"
+  },
+  {
+    "id": 29,
+    "termino": "Deshidratación",
+    "definicion": "Pérdida de más agua de la que el cuerpo recibe, lo que puede afectar su funcionamiento. Puede causar sed, boca seca, mareos y orina escasa.",
+    "categoria": "Enfermedades y condiciones"
+  },
+  {
+    "id": 30,
+    "termino": "Alergia",
+    "definicion": "Reacción del sistema de defensa del cuerpo ante una sustancia que normalmente no causa problemas en la mayoría de las personas, como el polvo, ciertos alimentos o el polen.",
+    "categoria": "Enfermedades y condiciones"
+  },
+  {
+    "id": 31,
+    "termino": "Asma",
+    "definicion": "Enfermedad crónica que afecta las vías respiratorias y puede provocar episodios de dificultad para respirar, tos, silbidos en el pecho y sensación de opresión.",
+    "categoria": "Enfermedades y condiciones"
+  },
+  {
+    "id": 32,
+    "termino": "Gastritis",
+    "definicion": "Inflamación del revestimiento interno del estómago. Puede causar dolor o ardor en la parte superior del abdomen, náuseas y sensación de llenura.",
+    "categoria": "Enfermedades y condiciones"
+  },
+  {
+    "id": 33,
+    "termino": "Reflujo gastroesofágico",
+    "definicion": "Problema que ocurre cuando el contenido del estómago regresa hacia el esófago, el conducto que lleva los alimentos hasta el estómago. Puede causar ardor en el pecho y sensación de acidez.",
+    "categoria": "Enfermedades y condiciones"
+  },
+  {
+    "id": 34,
+    "termino": "Infección urinaria",
+    "definicion": "Infección que afecta alguna parte del sistema urinario, como la vejiga o los riñones. Puede causar ardor al orinar, necesidad frecuente de ir al baño y dolor.",
+    "categoria": "Enfermedades y condiciones"
+  },
+  {
+    "id": 35,
+    "termino": "Osteoporosis",
+    "definicion": "Enfermedad en la que los huesos pierden densidad y se vuelven más débiles, aumentando el riesgo de sufrir fracturas.",
+    "categoria": "Enfermedades y condiciones"
+  },
+  {
+    "id": 36,
+    "termino": "Insulina",
+    "definicion": "Hormona producida por el páncreas que ayuda a que la glucosa de la sangre entre en las células para ser utilizada como energía.",
+    "categoria": "Conceptos médicos"
+  },
+  {
+    "id": 37,
+    "termino": "Triglicéridos",
+    "definicion": "Tipo de grasa que circula en la sangre y que el cuerpo utiliza para almacenar energía. Cuando sus niveles son elevados, pueden aumentar el riesgo de problemas cardiovasculares.",
+    "categoria": "Exámenes y mediciones"
+  },
+  {
+    "id": 38,
+    "termino": "Creatinina",
+    "definicion": "Sustancia de desecho que se produce en los músculos y se elimina principalmente por los riñones. Su nivel en la sangre ayuda a evaluar cómo están funcionando los riñones.",
+    "categoria": "Exámenes y mediciones"
+  },
+  {
+    "id": 39,
+    "termino": "Ecografía",
+    "definicion": "Examen que utiliza ondas de sonido para obtener imágenes del interior del cuerpo. Permite observar órganos, tejidos y, durante el embarazo, al bebé.",
+    "categoria": "Exámenes y mediciones"
+  },
+  {
+    "id": 40,
+    "termino": "Vacuna",
+    "definicion": "Preparación que ayuda al sistema de defensa del cuerpo a reconocer y combatir determinados microorganismos, reduciendo el riesgo de enfermar o desarrollar complicaciones.",
+    "categoria": "Prevención y cuidados"
+  }, 
+  {
+    "id": 41,
+    "termino": "Presión sistólica",
+    "definicion": "Es el número más alto de la medición de la presión arterial. Indica la fuerza que ejerce la sangre sobre las arterias cuando el corazón se contrae.",
+    "categoria": "Exámenes y mediciones"
+  },
+  {
+    "id": 42,
+    "termino": "Presión diastólica",
+    "definicion": "Es el número más bajo de la medición de la presión arterial. Indica la fuerza de la sangre sobre las arterias cuando el corazón se relaja entre latidos.",
+    "categoria": "Exámenes y mediciones"
+  },
+  {
+    "id": 43,
+    "termino": "Hipotensión",
+    "definicion": "Presión arterial más baja de lo habitual. En algunas personas no causa problemas, pero en otras puede provocar mareos, debilidad o desmayos.",
+    "categoria": "Enfermedades y condiciones"
+  },
+  {
+    "id": 44,
+    "termino": "Arritmia",
+    "definicion": "Alteración del ritmo del corazón, que puede hacer que lata demasiado rápido, demasiado lento o de forma irregular.",
+    "categoria": "Enfermedades y condiciones"
+  },
+  {
+    "id": 45,
+    "termino": "Infarto de miocardio",
+    "definicion": "Ocurre cuando se bloquea el flujo de sangre hacia una parte del corazón, lo que puede dañar el músculo cardíaco. También se conoce como ataque cardíaco.",
+    "categoria": "Enfermedades y condiciones"
+  },
+  {
+    "id": 46,
+    "termino": "Accidente cerebrovascular",
+    "definicion": "Ocurre cuando se interrumpe el flujo de sangre hacia una parte del cerebro o se rompe un vaso sanguíneo. Puede causar daño cerebral y requiere atención inmediata.",
+    "categoria": "Enfermedades y condiciones"
+  },
+  {
+    "id": 47,
+    "termino": "Insuficiencia cardíaca",
+    "definicion": "Condición en la que el corazón no puede bombear sangre de manera suficiente para cubrir las necesidades del organismo.",
+    "categoria": "Enfermedades y condiciones"
+  },
+  {
+    "id": 48,
+    "termino": "Aterosclerosis",
+    "definicion": "Enfermedad en la que se acumulan grasas y otras sustancias en las paredes de las arterias, haciendo que se estrechen y pierdan elasticidad.",
+    "categoria": "Enfermedades y condiciones"
+  },
+  {
+    "id": 49,
+    "termino": "Riesgo cardiovascular",
+    "definicion": "Probabilidad de que una persona presente una enfermedad del corazón o de los vasos sanguíneos durante un período determinado.",
+    "categoria": "Conceptos médicos"
+  },
+  {
+    "id": 50,
+    "termino": "Colesterol LDL",
+    "definicion": "Tipo de colesterol que transporta grasa hacia los tejidos. Cuando está elevado, favorece la acumulación de placas en las arterias, por lo que se conoce como colesterol malo.",
+    "categoria": "Exámenes y mediciones"
+  },
+  {
+    "id": 51,
+    "termino": "Colesterol HDL",
+    "definicion": "Tipo de colesterol que ayuda a transportar el exceso de colesterol desde los tejidos hacia el hígado para su eliminación. Se conoce como colesterol bueno.",
+    "categoria": "Exámenes y mediciones"
+  },
+  {
+    "id": 52,
+    "termino": "Presión de pulso",
+    "definicion": "Diferencia entre la presión sistólica y la presión diastólica. Es un dato que puede aportar información sobre la salud de las arterias y el corazón.",
+    "categoria": "Exámenes y mediciones"
+  },
+  {
+    "id": 53,
+    "termino": "Holter cardíaco",
+    "definicion": "Dispositivo portátil que registra la actividad eléctrica del corazón durante varias horas, generalmente mientras la persona realiza sus actividades habituales.",
+    "categoria": "Exámenes y mediciones"
+  },
+  {
+    "id": 54,
+    "termino": "MAPA",
+    "definicion": "Monitoreo Ambulatorio de la Presión Arterial. Examen que mide la presión arterial automáticamente durante el día y la noche, mientras la persona realiza sus actividades habituales.",
+    "categoria": "Exámenes y mediciones"
+  },
+  {
+    "id": 55,
+    "termino": "AMPA",
+    "definicion": "Automonitoreo de la Presión Arterial. Consiste en medir la presión arterial en casa con un tensiómetro, siguiendo las indicaciones de un profesional de salud.",
+    "categoria": "Exámenes y mediciones"
+  },
+  {
+    "id": 56,
+    "termino": "Hemoglobina glucosilada (HbA1c)",
+    "definicion": "Examen de sangre que muestra el promedio aproximado de glucosa durante los últimos dos o tres meses. Se utiliza para diagnosticar y controlar la diabetes.",
+    "categoria": "Exámenes y mediciones"
+  },
+  {
+    "id": 57,
+    "termino": "Hipoglucemia",
+    "definicion": "Disminución de la glucosa en sangre por debajo de los niveles normales. Puede provocar sudoración, temblores, hambre, mareos o confusión.",
+    "categoria": "Enfermedades y condiciones"
+  },
+  {
+    "id": 58,
+    "termino": "Hiperglucemia",
+    "definicion": "Aumento de la glucosa en sangre por encima de los niveles recomendados. Es frecuente en personas con diabetes cuando la enfermedad no está bien controlada.",
+    "categoria": "Enfermedades y condiciones"
+  },
+  {
+    "id": 59,
+    "termino": "Prediabetes",
+    "definicion": "Condición en la que los niveles de glucosa en sangre están por encima de lo normal, pero todavía no alcanzan los valores necesarios para diagnosticar diabetes.",
+    "categoria": "Enfermedades y condiciones"
+  },
+  {
+    "id": 60,
+    "termino": "Resistencia a la insulina",
+    "definicion": "Situación en la que las células del cuerpo responden menos a la insulina, por lo que el organismo necesita producir más cantidad para controlar la glucosa en sangre.",
+    "categoria": "Enfermedades y condiciones"
+  },
+  {
+    "id": 61,
+    "termino": "Glucemia en ayunas",
+    "definicion": "Medición de la cantidad de glucosa en sangre después de no haber comido ni bebido nada que aporte calorías durante al menos ocho horas.",
+    "categoria": "Exámenes y mediciones"
+  },
+  {
+    "id": 62,
+    "termino": "Glucemia posprandial",
+    "definicion": "Medición de la glucosa en sangre después de comer. Permite conocer cómo responde el organismo a los alimentos.",
+    "categoria": "Exámenes y mediciones"
+  },
+  {
+    "id": 63,
+    "termino": "Glucómetro",
+    "definicion": "Dispositivo que permite medir la cantidad de glucosa en sangre, generalmente mediante una pequeña gota obtenida de un dedo.",
+    "categoria": "Exámenes y mediciones"
+  },
+  {
+    "id": 64,
+    "termino": "Cetoacidosis diabética",
+    "definicion": "Complicación grave de la diabetes que ocurre cuando el cuerpo produce demasiadas sustancias llamadas cetonas debido a la falta de insulina. Requiere atención médica urgente.",
+    "categoria": "Enfermedades y condiciones"
+  },
+  {
+    "id": 65,
+    "termino": "Neuropatía diabética",
+    "definicion": "Daño en los nervios causado por la diabetes, que puede provocar hormigueo, dolor, pérdida de sensibilidad o debilidad, especialmente en los pies y las piernas.",
+    "categoria": "Enfermedades y condiciones"
+  },
+  {
+    "id": 66,
+    "termino": "Nefropatía diabética",
+    "definicion": "Daño en los riñones relacionado con la diabetes, que puede afectar su capacidad para filtrar los desechos de la sangre.",
+    "categoria": "Enfermedades y condiciones"
+  },
+  {
+    "id": 67,
+    "termino": "Retinopatía diabética",
+    "definicion": "Daño en los pequeños vasos sanguíneos de la retina causado por la diabetes. Puede afectar la visión y, si no se trata, provocar pérdida visual.",
+    "categoria": "Enfermedades y condiciones"
+  },
+  {
+    "id": 68,
+    "termino": "Índice de masa corporal (IMC)",
+    "definicion": "Medida que relaciona el peso con la estatura para orientar la clasificación del peso corporal. No mide directamente la cantidad de grasa del cuerpo.",
+    "categoria": "Exámenes y mediciones"
+  },
+  {
+    "id": 69,
+    "termino": "Síndrome metabólico",
+    "definicion": "Conjunto de condiciones que aparecen juntas, como aumento de la cintura, presión arterial elevada, glucosa alta y alteraciones en las grasas de la sangre. Aumenta el riesgo cardiovascular y de diabetes.",
+    "categoria": "Enfermedades y condiciones"
+  },
+  {
+    "id": 70,
+    "termino": "Páncreas",
+    "definicion": "Órgano ubicado detrás del estómago que produce sustancias para ayudar a digerir los alimentos y hormonas, como la insulina, que regulan la glucosa en sangre.",
+    "categoria": "Órganos y sistemas"
+  },
+  {
+    "id": 71,
+    "termino": "Glucagón",
+    "definicion": "Hormona producida por el páncreas que ayuda a aumentar la glucosa en sangre cuando sus niveles son demasiado bajos.",
+    "categoria": "Conceptos médicos"
+  },
+  {
+    "id": 72,
+    "termino": "TSH",
+    "definicion": "Hormona producida por la hipófisis que regula la actividad de la tiroides. Su medición en sangre ayuda a detectar problemas en el funcionamiento de esta glándula.",
+    "categoria": "Exámenes y mediciones"
+  },
+  {
+    "id": 73,
+    "termino": "T4 libre",
+    "definicion": "Forma libre de la hormona tiroxina que circula en la sangre y puede ser utilizada por el organismo. Su medición ayuda a evaluar el funcionamiento de la tiroides.",
+    "categoria": "Exámenes y mediciones"
+  },
+  {
+    "id": 74,
+    "termino": "T3",
+    "definicion": "Hormona tiroidea llamada triyodotironina, que participa en la regulación del metabolismo, la temperatura corporal y el funcionamiento de distintos órganos.",
+    "categoria": "Conceptos médicos"
+  },
+  {
+    "id": 75,
+    "termino": "Glándula tiroides",
+    "definicion": "Glándula ubicada en la parte delantera del cuello que produce hormonas encargadas de regular el metabolismo, la energía y otras funciones del organismo.",
+    "categoria": "Órganos y sistemas"
+  },
+  {
+    "id": 76,
+    "termino": "Hipertiroidismo",
+    "definicion": "Condición en la que la glándula tiroides produce más hormonas de las que el cuerpo necesita. Puede causar pérdida de peso, palpitaciones, temblores y nerviosismo.",
+    "categoria": "Enfermedades y condiciones"
+  },
+  {
+    "id": 77,
+    "termino": "Tiroiditis de Hashimoto",
+    "definicion": "Enfermedad autoinmune en la que el sistema de defensa del cuerpo ataca la glándula tiroides y puede provocar una disminución de su funcionamiento.",
+    "categoria": "Enfermedades y condiciones"
+  },
+  {
+    "id": 78,
+    "termino": "Anticuerpos anti-TPO",
+    "definicion": "Anticuerpos que atacan una enzima de la glándula tiroides. Su presencia en la sangre puede ayudar a identificar enfermedades tiroideas autoinmunes.",
+    "categoria": "Exámenes y mediciones"
+  },
+  {
+    "id": 79,
+    "termino": "Bocio",
+    "definicion": "Aumento del tamaño de la glándula tiroides, que puede producir una hinchazón visible en la parte delantera del cuello.",
+    "categoria": "Enfermedades y condiciones"
+  },
+  {
+    "id": 80,
+    "termino": "Nódulo tiroideo",
+    "definicion": "Crecimiento o bulto dentro de la glándula tiroides. La mayoría son benignos, pero algunos necesitan estudios adicionales.",
+    "categoria": "Enfermedades y condiciones"
+  },
+  {
+    "id": 81,
+    "termino": "Levotiroxina",
+    "definicion": "Medicamento que reemplaza la hormona tiroidea que el organismo no produce en cantidad suficiente. Se utiliza principalmente para tratar el hipotiroidismo.",
+    "categoria": "Medicamentos y tratamientos"
+  },
+  {
+    "id": 82,
+    "termino": "Metabolismo",
+    "definicion": "Conjunto de procesos que realiza el cuerpo para transformar los alimentos en energía y mantener sus funciones vitales.",
+    "categoria": "Conceptos médicos"
+  },
+  {
+    "id": 83,
+    "termino": "Hipófisis",
+    "definicion": "Pequeña glándula ubicada en la base del cerebro que produce hormonas y regula la actividad de otras glándulas del organismo.",
+    "categoria": "Órganos y sistemas"
+  },
+  {
+    "id": 84,
+    "termino": "Hormona",
+    "definicion": "Sustancia producida por determinadas glándulas y órganos que viaja por la sangre y ayuda a regular funciones del cuerpo, como el crecimiento, el metabolismo y la reproducción.",
+    "categoria": "Conceptos médicos"
+  },
+  {
+    "id": 85,
+    "termino": "Melatonina",
+    "definicion": "Hormona que produce principalmente el cerebro en respuesta a la oscuridad y que ayuda a regular el ciclo de sueño y vigilia.",
+    "categoria": "Conceptos médicos"
+  },
+  {
+    "id": 86,
+    "termino": "Cortisol",
+    "definicion": "Hormona producida por las glándulas suprarrenales que participa en la respuesta al estrés, la regulación de la glucosa y otras funciones del organismo.",
+    "categoria": "Conceptos médicos"
+  },
+  {
+    "id": 87,
+    "termino": "Sueño REM",
+    "definicion": "Fase del sueño en la que los ojos se mueven rápidamente y el cerebro presenta una actividad intensa. Es una etapa importante para la memoria y el procesamiento de las emociones.",
+    "categoria": "Conceptos médicos"
+  },
+  {
+    "id": 88,
+    "termino": "Sueño no REM",
+    "definicion": "Conjunto de fases del sueño que incluyen desde el sueño ligero hasta el sueño profundo. Durante estas etapas el cuerpo descansa y recupera energía.",
+    "categoria": "Conceptos médicos"
+  },
+  {
+    "id": 89,
+    "termino": "Ritmo circadiano",
+    "definicion": "Reloj interno del organismo que regula los cambios que se repiten aproximadamente cada 24 horas, como el sueño, la temperatura corporal y la liberación de hormonas.",
+    "categoria": "Conceptos médicos"
+  },
+  {
+    "id": 90,
+    "termino": "Insomnio",
+    "definicion": "Problema del sueño que dificulta quedarse dormido, mantener el sueño o volver a dormir después de despertarse. Puede afectar el descanso y las actividades diarias.",
+    "categoria": "Enfermedades y condiciones"
+  },
+  {
+    "id": 91,
+    "termino": "Apnea obstructiva del sueño",
+    "definicion": "Trastorno en el que las vías respiratorias se estrechan o bloquean repetidamente durante el sueño, provocando pausas en la respiración y alteraciones del descanso.",
+    "categoria": "Enfermedades y condiciones"
+  },
+  {
+    "id": 92,
+    "termino": "Somnolencia diurna",
+    "definicion": "Sensación excesiva de sueño durante el día, incluso cuando la persona debería estar despierta y realizando sus actividades habituales.",
+    "categoria": "Signos y síntomas"
+  },
+  {
+    "id": 93,
+    "termino": "Privación del sueño",
+    "definicion": "Situación en la que una persona duerme menos tiempo del que necesita, lo que puede afectar su concentración, memoria, estado de ánimo y salud.",
+    "categoria": "Conceptos médicos"
+  },
+  {
+    "id": 94,
+    "termino": "Higiene del sueño",
+    "definicion": "Conjunto de hábitos y condiciones que ayudan a dormir mejor, como mantener horarios regulares, reducir la luz por la noche y evitar estimulantes antes de acostarse.",
+    "categoria": "Prevención y cuidados"
+  },
+  {
+    "id": 95,
+    "termino": "Insomnio crónico",
+    "definicion": "Problema persistente para dormir que ocurre al menos tres noches por semana durante tres meses o más, y que afecta el funcionamiento durante el día.",
+    "categoria": "Enfermedades y condiciones"
+  },
+  {
+    "id": 96,
+    "termino": "Parasomnia",
+    "definicion": "Conducta o experiencia inusual que ocurre durante el sueño, al quedarse dormido o al despertar. Algunos ejemplos son el sonambulismo y las pesadillas.",
+    "categoria": "Enfermedades y condiciones"
+  },
+  {
+    "id": 97,
+    "termino": "Polisomnografía",
+    "definicion": "Estudio que registra diferentes funciones del cuerpo durante el sueño, como la respiración, la actividad cerebral, el ritmo cardíaco y los movimientos.",
+    "categoria": "Exámenes y mediciones"
+  },
+  {
+    "id": 98,
+    "termino": "Sonambulismo",
+    "definicion": "Trastorno del sueño en el que una persona realiza actividades, como caminar o hablar, mientras permanece dormida.",
+    "categoria": "Enfermedades y condiciones"
+  },
+  {
+    "id": 99,
+    "termino": "Bruxismo",
+    "definicion": "Hábito involuntario de apretar o rechinar los dientes, que puede ocurrir durante el sueño o mientras la persona está despierta.",
+    "categoria": "Enfermedades y condiciones"
+  },
+  {
+    "id": 100,
+    "termino": "Narcolepsia",
+    "definicion": "Trastorno neurológico que afecta el control del sueño y puede provocar una necesidad intensa e inesperada de dormir durante el día.",
+    "categoria": "Enfermedades y condiciones"
+  },
+  {
+    "id": 101,
+    "termino": "Esófago",
+    "definicion": "Conducto muscular que conecta la garganta con el estómago y permite que los alimentos y líquidos lleguen hasta él.",
+    "categoria": "Órganos y sistemas"
+  },
+  {
+    "id": 102,
+    "termino": "Estómago",
+    "definicion": "Órgano del sistema digestivo donde los alimentos se mezclan con los jugos gástricos para comenzar su descomposición.",
+    "categoria": "Órganos y sistemas"
+  },
+  {
+    "id": 103,
+    "termino": "Intestino delgado",
+    "definicion": "Parte del sistema digestivo donde se completa gran parte de la digestión y se absorben la mayoría de los nutrientes de los alimentos.",
+    "categoria": "Órganos y sistemas"
+  },
+  {
+    "id": 104,
+    "termino": "Intestino grueso",
+    "definicion": "Parte final del sistema digestivo que absorbe agua y ayuda a formar las heces antes de su eliminación.",
+    "categoria": "Órganos y sistemas"
+  },
+  {
+    "id": 105,
+    "termino": "Microbiota intestinal",
+    "definicion": "Conjunto de microorganismos que viven en el intestino y participan en la digestión, la protección frente a algunos microorganismos dañinos y el funcionamiento del sistema de defensa.",
+    "categoria": "Conceptos médicos"
+  },
+  {
+    "id": 106,
+    "termino": "Helicobacter pylori",
+    "definicion": "Bacteria que puede vivir en el estómago y causar inflamación, úlceras y otros problemas digestivos.",
+    "categoria": "Enfermedades y condiciones"
+  },
+  {
+    "id": 107,
+    "termino": "Úlcera péptica",
+    "definicion": "Herida que aparece en el revestimiento del estómago o de la primera parte del intestino delgado. Puede causar dolor abdominal y sangrado.",
+    "categoria": "Enfermedades y condiciones"
+  },
+  {
+    "id": 108,
+    "termino": "Acidez estomacal",
+    "definicion": "Sensación de ardor que suele aparecer en la parte superior del abdomen o detrás del pecho, generalmente relacionada con el regreso del ácido del estómago hacia el esófago.",
+    "categoria": "Signos y síntomas"
+  },
+  {
+    "id": 109,
+    "termino": "Distensión abdominal",
+    "definicion": "Sensación de hinchazón o aumento de volumen del abdomen, que puede acompañarse de gases, presión o molestias.",
+    "categoria": "Signos y síntomas"
+  },
+  {
+    "id": 110,
+    "termino": "Colon irritable",
+    "definicion": "Trastorno digestivo que puede causar dolor abdominal, gases, diarrea, estreñimiento o cambios en las deposiciones, sin que exista un daño visible en el intestino.",
+    "categoria": "Enfermedades y condiciones"
+  },
+  {
+    "id": 111,
+    "termino": "Colonoscopia",
+    "definicion": "Examen que permite observar el interior del intestino grueso mediante un tubo flexible con una cámara. Se utiliza para detectar lesiones, pólipos y cáncer colorrectal.",
+    "categoria": "Exámenes y mediciones"
+  },
+  {
+    "id": 112,
+    "termino": "Endoscopia digestiva alta",
+    "definicion": "Examen que permite observar el interior del esófago, el estómago y la primera parte del intestino delgado mediante un tubo delgado con una cámara.",
+    "categoria": "Exámenes y mediciones"
+  },
+  {
+    "id": 113,
+    "termino": "Pólipo",
+    "definicion": "Crecimiento anormal de tejido que aparece en el revestimiento de un órgano, como el colon. Algunos pólipos pueden convertirse en cáncer con el paso del tiempo.",
+    "categoria": "Enfermedades y condiciones"
+  },
+  {
+    "id": 114,
+    "termino": "Cáncer colorrectal",
+    "definicion": "Enfermedad en la que aparecen células cancerosas en el colon o el recto. Su detección temprana puede mejorar las posibilidades de tratamiento.",
+    "categoria": "Enfermedades y condiciones"
+  },
+  {
+    "id": 115,
+    "termino": "Sangre oculta en heces",
+    "definicion": "Pequeñas cantidades de sangre en las deposiciones que no se pueden observar a simple vista. Su detección puede ayudar a identificar problemas en el sistema digestivo.",
+    "categoria": "Exámenes y mediciones"
+  },
+  {
+    "id": 116,
+    "termino": "Moco",
+    "definicion": "Sustancia espesa y resbaladiza que producen algunas partes del cuerpo para proteger y lubricar sus superficies, como las vías respiratorias y el sistema digestivo.",
+    "categoria": "Conceptos médicos"
+  },
+  {
+    "id": 117,
+    "termino": "Estreñimiento crónico",
+    "definicion": "Dificultad persistente para evacuar, generalmente acompañada de heces duras, esfuerzo al defecar o sensación de evacuación incompleta.",
+    "categoria": "Enfermedades y condiciones"
+  },
+  {
+    "id": 118,
+    "termino": "Dispepsia",
+    "definicion": "Conjunto de molestias en la parte superior del abdomen, como dolor, ardor, llenura rápida o sensación de pesadez después de comer. También se conoce como indigestión.",
+    "categoria": "Signos y síntomas"
+  },
+  {
+    "id": 119,
+    "termino": "Ictericia",
+    "definicion": "Coloración amarillenta de la piel y la parte blanca de los ojos debido a un aumento de bilirrubina en la sangre.",
+    "categoria": "Signos y síntomas"
+  },
+  {
+    "id": 120,
+    "termino": "Pérdida de peso involuntaria",
+    "definicion": "Disminución del peso corporal sin haberlo buscado mediante cambios en la alimentación o la actividad física. Puede ser una señal de diferentes problemas de salud.",
+    "categoria": "Signos y síntomas"
+  },
+  {
+    "id": 121,
+    "termino": "Cáncer",
+    "definicion": "Grupo de enfermedades en las que algunas células del cuerpo crecen y se multiplican sin control, pudiendo invadir tejidos cercanos o extenderse a otras partes del organismo.",
+    "categoria": "Enfermedades y condiciones"
+  },
+  {
+    "id": 122,
+    "termino": "Tumor benigno",
+    "definicion": "Crecimiento anormal de células que no invade los tejidos cercanos ni se extiende a otras partes del cuerpo.",
+    "categoria": "Enfermedades y condiciones"
+  },
+  {
+    "id": 123,
+    "termino": "Tumor maligno",
+    "definicion": "Crecimiento de células cancerosas que puede invadir los tejidos cercanos y extenderse a otras partes del organismo.",
+    "categoria": "Enfermedades y condiciones"
+  },
+  {
+    "id": 124,
+    "termino": "Metástasis",
+    "definicion": "Proceso por el que las células cancerosas se desprenden del tumor original y se desplazan a otras partes del cuerpo, donde pueden formar nuevos tumores.",
+    "categoria": "Enfermedades y condiciones"
+  },
+  {
+    "id": 125,
+    "termino": "Biopsia",
+    "definicion": "Procedimiento en el que se extrae una pequeña muestra de tejido para analizarla en un laboratorio y determinar si presenta alteraciones o células cancerosas.",
+    "categoria": "Exámenes y mediciones"
+  },
+  {
+    "id": 126,
+    "termino": "Citología",
+    "definicion": "Examen de laboratorio que estudia las células para identificar cambios o alteraciones. Puede utilizarse, por ejemplo, en la detección de lesiones del cuello uterino.",
+    "categoria": "Exámenes y mediciones"
+  },
+  {
+    "id": 127,
+    "termino": "Virus del papiloma humano (VPH)",
+    "definicion": "Grupo de virus que se transmiten principalmente por contacto sexual. Algunos tipos pueden causar verrugas y otros están relacionados con el desarrollo de ciertos cánceres.",
+    "categoria": "Enfermedades y condiciones"
+  },
+  {
+    "id": 128,
+    "termino": "Papanicolaou",
+    "definicion": "Prueba que recoge células del cuello uterino para identificar cambios que podrían convertirse en cáncer si no se detectan y tratan a tiempo.",
+    "categoria": "Exámenes y mediciones"
+  },
+  {
+    "id": 129,
+    "termino": "Mamografía",
+    "definicion": "Examen de imagen que utiliza rayos X para observar las mamas y detectar cambios que podrían indicar cáncer de mama.",
+    "categoria": "Exámenes y mediciones"
+  },
+  {
+    "id": 130,
+    "termino": "Antígeno prostático específico (PSA)",
+    "definicion": "Sustancia producida por la próstata que puede medirse en la sangre. Su nivel puede elevarse por diferentes causas, incluido el cáncer de próstata.",
+    "categoria": "Exámenes y mediciones"
+  },
+  {
+    "id": 131,
+    "termino": "Tamizaje",
+    "definicion": "Proceso de realizar pruebas a personas que no presentan síntomas para identificar posibles enfermedades o alteraciones en una etapa temprana.",
+    "categoria": "Prevención y cuidados"
+  },
+  {
+    "id": 132,
+    "termino": "Detección temprana",
+    "definicion": "Identificación de una enfermedad en sus primeras etapas, antes de que avance o produzca complicaciones importantes.",
+    "categoria": "Prevención y cuidados"
+  },
+  {
+    "id": 133,
+    "termino": "Quimioterapia",
+    "definicion": "Tratamiento contra el cáncer que utiliza medicamentos para destruir células cancerosas o impedir que se multipliquen.",
+    "categoria": "Medicamentos y tratamientos"
+  },
+  {
+    "id": 134,
+    "termino": "Radioterapia",
+    "definicion": "Tratamiento que utiliza radiación de alta energía para destruir células cancerosas o reducir el tamaño de los tumores.",
+    "categoria": "Medicamentos y tratamientos"
+  },
+  {
+    "id": 135,
+    "termino": "Hemograma",
+    "definicion": "Examen de sangre que mide diferentes componentes, como los glóbulos rojos, los glóbulos blancos, las plaquetas y la hemoglobina.",
+    "categoria": "Exámenes y mediciones"
+  },
+  {
+    "id": 136,
+    "termino": "Leucocitos",
+    "definicion": "También conocidos como glóbulos blancos, son células de la sangre que ayudan al organismo a defenderse de infecciones y otras amenazas.",
+    "categoria": "Exámenes y mediciones"
+  },
+  {
+    "id": 137,
+    "termino": "Plaquetas",
+    "definicion": "Pequeños fragmentos de células que circulan en la sangre y ayudan a formar coágulos para detener las hemorragias.",
+    "categoria": "Exámenes y mediciones"
+  },
+  {
+    "id": 138,
+    "termino": "Bilirrubina",
+    "definicion": "Sustancia amarillenta que se produce cuando el cuerpo descompone los glóbulos rojos envejecidos. Su medición ayuda a evaluar el funcionamiento del hígado y otras condiciones.",
+    "categoria": "Exámenes y mediciones"
+  },
+  {
+    "id": 139,
+    "termino": "Antibiótico",
+    "definicion": "Medicamento utilizado para tratar infecciones causadas por bacterias. No sirve para combatir infecciones producidas por virus, como la gripe o el resfriado común.",
+    "categoria": "Medicamentos y tratamientos"
+  },
+  {
+    "id": 140,
+    "termino": "Antiinflamatorio",
+    "definicion": "Medicamento que ayuda a reducir la inflamación y puede aliviar el dolor. Algunos también disminuyen la fiebre.",
+    "categoria": "Medicamentos y tratamientos"
   }
 ]

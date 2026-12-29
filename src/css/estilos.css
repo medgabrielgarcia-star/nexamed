@@ -916,7 +916,7 @@ a{
 /* 1. TABLET: 601px - 930px
    ---------------------------------------------------------- */
 
-@media (min-width: 601px) and (max-width: 930px) {
+@media (min-width: 601px) and (max-width: 1000px) {
 
   /* Cabecera y navegación desplegable */
 

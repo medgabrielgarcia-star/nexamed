@@ -14,12 +14,23 @@ async function cargarTerminos(){
   }
 }
 
+function seleccionarAleatorios(terminos, cantidad){
+    const copia = [...terminos];
+    for(let i = copia.length - 1; i > 0; i--){
+        const j = Math.floor(Math.random() * (i+1));
+        [copia[i], copia[j]] = [copia[j], copia[i]];
+    }
+    return copia.slice(0, cantidad)
+}
+
 function mostrarTerminos(terminos) {
   const contenedor = document.getElementById("lista__terminos");
 
-  contenedor.innerHTML = "";
+  contenedor.textContent = "";
 
-  terminos.slice(0, 6).forEach((termino) => {
+  const seleccion = seleccionarAleatorios(terminos, 6);
+
+  seleccion.forEach((termino) => {
     const elemento = document.createElement("article");
 
     elemento.classList.add("tarjeta__termino");
