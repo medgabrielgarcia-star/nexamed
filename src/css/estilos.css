@@ -336,11 +336,6 @@ a{
     position: absolute;    
 }
 
-
-.tarjeta__flecha {
-
-}
-
 .tarjeta:hover {
   border-color: var(--azul-medico);
   box-shadow: 0 8px 24px rgb(10 25 41 / 8%);
@@ -370,6 +365,7 @@ a{
 .terminos__populares p{
     margin-bottom: 1.5rem;
 }
+
 .lista__terminos {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -405,7 +401,7 @@ a{
   background-color: var(--color-fondo);
   border-radius: 999px;
   font-size: 0.8rem;
-  font-weight: 600;
+  font-weight: 700;
 }
 
 
