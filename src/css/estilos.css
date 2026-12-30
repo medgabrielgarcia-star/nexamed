@@ -290,11 +290,11 @@ a{
   position: relative;
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  padding: 1.5rem;
+  justify-content: space-between;
+  padding: 1.4rem;
   background-color: var(--color-superficie);
   border: 1px solid var(--color-borde);
-  border-radius: 16px;
+  border-radius: 1rem;
   text-decoration: none; 
   transition:
     border-color 180ms ease,
@@ -305,21 +305,13 @@ a{
 .tarjeta__icono {
   display: grid;
   place-items: center;
-  width: 3rem;
-  height: 3rem;
+  width: 3.5rem;
+  height: 3.5rem;
   margin-bottom: 1rem;
   color: var(--azul-accion);
   background-color: var(--color-fondo);
   border-radius: 12px;
 }
-
-.tarjeta__icono svg {
-  display: block;
-  width: 1.5rem;
-  height: 1.5rem;
-  flex-shrink: 0;
-}
-
 
 .tarjeta__titulo {
   margin: 0 0 0.5rem;
@@ -336,14 +328,17 @@ a{
   line-height: 1.6;
 }
 
+.tarjeta__flecha{
+    font-size: 2rem;
+    align-self: flex-end;
+    color: var(--azul-accion);
+    font-weight: 900;
+    position: absolute;    
+}
+
 
 .tarjeta__flecha {
-  align-self: flex-end;
-  margin-top: 0.75rem;
-  color: var(--azul-accion);
-  font-size: 1.25rem;
-  line-height: 1;
-  transition: transform 180ms ease;
+
 }
 
 .tarjeta:hover {
@@ -361,27 +356,7 @@ a{
   outline-offset: 3px;
 }
 
-/* TERMINOS MEDICOS POPULARES */
-
-/*.terminos__populares {
-  margin-block: 3rem;
-}
-
-.terminos__populares .contenedor {
-  width: min(100% - 2rem, 1100px);
-  margin-inline: auto;
-}
-
-.terminos__populares h2 {
-  font-size: clamp(1.6rem, 3vw, 2.2rem);
-  letter-spacing: -0.03em;
-}
-
-.terminos__populares .contenedor > p {
-  margin-bottom: 1.5rem;
-  color: var(--color-texto-secundario);
-  font-size: 1.05rem;
-}*/ 
+/* TERMINOS MEDICOS POPULARES*/
 
 .terminos__populares {
   margin-block: 3rem;
