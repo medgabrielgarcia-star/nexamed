@@ -1,0 +1,18 @@
+{
+  "name": "Nexamed | Educación en salud",
+  "short_name": "Nexamed",
+  "description": "Información y educación en salud clara, accesible y confiable.",
+  "lang": "es-EC",
+  "start_url": "/nexamed/",
+  "scope": "/nexamed/",
+  "display": "standalone",
+  "background_color": "#EAF2F6",
+  "theme_color": "#0A1929",
+  "icons": [
+    {
+      "src": "/nexamed/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
