@@ -95,7 +95,7 @@ a{
 }
 
 .marca img{
-  width: 240px;
+  width: 230px;
   height: auto;
   filter: drop-shadow(0 12px 21px #5A51E8BF);
 }
@@ -161,7 +161,7 @@ a{
 .contenido{
   width: min(100% - 2rem, 1100px);
   margin-inline: auto;
-  margin-top: 3rem;
+  margin-top: 2rem;
 }
 
 .presentacion{
@@ -407,35 +407,20 @@ a{
 
 /* ORIENTACION PARA EL VISITANTE */
 
-.orientacion {
-  margin-block: 3rem;
-}
-
-.orientacion__encabezado {
-  margin-bottom: 1.5rem;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  gap: 0.5rem;
-}
-
-.orientacion__encabezado h2{
-  margin-bottom: 0.75rem;
-  font-size: clamp(1.6rem, 3vw, 2.2rem);
-  letter-spacing: -0.03em;
-  text-align: center;
-}
-
-.orientacion__encabezado p {
-  color: var(--color-texto-secundario); 
-  font-size: 1.05rem;
+.orientacion__encabezado{
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    align-items: center;
+    gap: 1.3rem;
+    margin-bottom: 1.3rem;
 }
 
 .orientacion__lista{
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1rem;
+  border: 1px solid black;
 }
 
 .orientacion__item {
@@ -448,6 +433,7 @@ a{
 .orientacion__item h3{
   margin-bottom: 0.9rem;
   font-size: 1.05rem;
+  text-align: center;
 }
 
 .orientacion__item p{
@@ -968,6 +954,10 @@ a{
 
   /* Presentación principal */
 
+  .contenido{
+    margin-top: 1rem;
+  }
+
   .presentacion {
     grid-template-columns: minmax(0, 1fr);
     gap: 1.5rem;
@@ -993,6 +983,19 @@ a{
 
   .buscador__diccionario input {
     width: 100%;
+  }
+
+  #orientacion__titulo{
+    text-align: center;
+  }
+
+  .orientacion__lista{
+    border: none;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .orientacion__item p, .orientacion__item h2{
+    text-align: center;
   }
 
   .presentacion__visual {
