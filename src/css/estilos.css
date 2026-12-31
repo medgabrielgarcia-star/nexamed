@@ -135,7 +135,7 @@ a{
 
 .navegacion__enlace:hover, .navegacion__enlace[aria-current="page"] {
   color: var(--color-superficie);
-  background-color: var(--violeta-accion);
+  background-color: var(--violeta);
   padding: 0.5rem 0.7rem;
 }
 
@@ -282,16 +282,16 @@ a{
 .secciones {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1rem;
-  margin-block: 2.5rem 3rem;
+  gap: 2rem;
+  margin: 2.4rem;
 }
 
 .tarjeta {
-  position: relative;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  padding: 1.4rem;
+  justify-content: space-evenly;
+  padding: 2.3rem;
+  gap: 1.7rem;
   background-color: var(--color-superficie);
   border: 1px solid var(--color-borde);
   border-radius: 1rem;
@@ -300,6 +300,8 @@ a{
     border-color 180ms ease,
     box-shadow 180ms ease,
     transform 180ms ease;
+    position: relative;
+    z-index: 1
 }
 
 .tarjeta__icono {
@@ -307,14 +309,12 @@ a{
   place-items: center;
   width: 3.5rem;
   height: 3.5rem;
-  margin-bottom: 1rem;
   color: var(--azul-accion);
   background-color: var(--color-fondo);
   border-radius: 12px;
 }
 
 .tarjeta__titulo {
-  margin: 0 0 0.5rem;
   color: var(--color-texto);
   font-family: var(--fuente-titulos);
   font-size: 1.15rem;
@@ -322,7 +322,6 @@ a{
 }
 
 .tarjeta__descripcion {
-  margin: 0;
   color: var(--color-texto-secundario);
   font-size: 0.95rem;
   line-height: 1.6;
@@ -333,7 +332,9 @@ a{
     align-self: flex-end;
     color: var(--azul-accion);
     font-weight: 900;
-    position: absolute;    
+    position: absolute;
+    top:0;
+    margin-top: 1.7rem;
 }
 
 .tarjeta:hover {
@@ -373,35 +374,38 @@ a{
 }
 
 .tarjeta__termino {
-  min-width: 0;
-  padding: 1.4rem 1.7rem;
+  padding: 1.7rem;
   background-color: var(--color-superficie);
   border: 1px solid var(--color-borde);
   border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
 }
 
 .tarjeta__termino h3 {
-  margin-bottom: 0.65rem;
   color: var(--color-texto);
   font-size: 1.1rem;
   text-align: center;
+  margin: 0.7rem;
 }
 
 .tarjeta__termino p {
-  margin-bottom: 0.85rem;
   color: var(--color-texto-secundario);
   font-size: 0.95rem;
   line-height: 1.6;
 }
 
 .tarjeta__termino span {
-  display: inline-block;
-  padding: 0.25rem 0.65rem;
-  color: var(--azul-accion);
-  background-color: var(--color-fondo);
-  border-radius: 999px;
-  font-size: 0.8rem;
-  font-weight: 700;
+    align-self: end;
+    padding: 0.25rem 0.65rem;
+    color: var(--azul-accion);
+    background-color: var(--color-fondo);
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 700;
 }
 
 
@@ -880,7 +884,7 @@ a{
    ========================================================== */
 
 
-/* 1. TABLET: 601px - 930px
+/* 1. TABLET: 601px - 1000px
    ---------------------------------------------------------- */
 
 @media (min-width: 601px) and (max-width: 1000px) {
