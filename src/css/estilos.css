@@ -417,10 +417,16 @@ a{
 }
 
 .orientacion__lista{
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1rem;
-  border: 1px solid black;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    align-items: center;
+    gap: 2rem;
+    padding: 1rem;
+}
+
+.orientacion__lista > :last-child {
+    grid-column: 2;
 }
 
 .orientacion__item {
