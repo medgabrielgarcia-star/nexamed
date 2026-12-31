@@ -937,6 +937,9 @@ a{
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  .orientacion__lista{
+    grid-template-columns: repeat(2, 1fr);
+  }
   /* Footer */
 
   .pie__contenido {
@@ -1100,13 +1103,16 @@ a{
     grid-template-columns: 1fr;
   }
 
+  .orientacion__lista{
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1; 
+    flex-shrink: 1;
+  }
+
   .orientacion__encabezado {
     margin: 1.5rem;
     padding: 0.4rem;
-  }
-
-  .orientacion__lista {
-    grid-template-columns: 1fr;
   }
 
   .secciones {
