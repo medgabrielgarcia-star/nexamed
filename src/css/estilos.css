@@ -283,7 +283,7 @@ a{
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 2rem;
-  margin: 2.4rem;
+  margin: 2.4rem 0;
 }
 
 .tarjeta {
@@ -426,7 +426,7 @@ a{
     grid-template-rows: repeat(2, 1fr);
     align-items: center;
     gap: 2rem;
-    padding: 1rem;
+    padding: 1rem 0;
 }
 
 .orientacion__lista > :last-child {
@@ -1098,7 +1098,6 @@ a{
   }
 
   .presentacion {
-    padding-block: 2rem 1.25rem;
     grid-template-columns: 1fr;
     gap: 1.5rem;
   }
@@ -1110,8 +1109,8 @@ a{
   .orientacion__lista{
     display: flex;
     flex-direction: column;
-    flex-grow: 1; 
-    flex-shrink: 1;
+    align-items: stretch;
+    gap: 1rem;
   }
 
   .orientacion__encabezado {
@@ -1121,6 +1120,15 @@ a{
 
   .secciones {
     grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  
+  .tarjeta, .tarjeta__termino, .orientacion__item{
+    padding:1.25rem;
+  }
+  
+  .tarjeta__flecha{
+    margin-top:1.25rem;
   }
 
   /* Artículos */
@@ -1228,3 +1236,5 @@ a{
     transform: none;
   }
 }
+
+
